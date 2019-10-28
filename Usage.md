@@ -1,4 +1,4 @@
-Command line Switches:
+### Command line Switches:
 
 <table>
   <tr>
@@ -24,7 +24,7 @@ Command line Switches:
   <tr>
     <td>-H</td>
     <td>#</td>
-    <td>#=2..9 number of sdcard images - hostname + number suffix.<br>- Only valid with -i image operation.<br></td>
+    <td>#=2..9 number of sdcard images - hostname + number suffix.<br>- Only valid with '-i' image option.<br>- Only valid with '-h name' option<br></td>
   </tr>
   <tr>
     <td>-u</td>
@@ -34,7 +34,7 @@ Command line Switches:
   <tr>
     <td>-s</td>
     <td></td>
-    <td>Start a chroot shell on Raspian using the arm emulator.<br>- If config # was specified this will run following the config operations.<br>- Only valid with -i image operation.<br>- Type "exit" to close the shell.</td>
+    <td>Start a chroot shell on Raspian using the arm emulator.<br>- If config # was specified this will run following the config operations.<br>- Only valid with '-i' image option.<br>- Type "exit" to close the shell.</td>
   </tr>
   <tr>
     <td>-t</td>
@@ -53,6 +53,18 @@ Command line Switches:
   </tr>
 </table>
 
-Usage examples:
+### Usage examples:
+
+`./rpido.sh`
+
+Running the script with no parameters will check for the "normal" (not "full" and not "lite") and download it if necessary and write it to an SD card.
+
+`./rpido.sh -u full`
+
+Using the -u parameter allows the selection of the 3 image sizes.  Here "full" makes the script look for the Raspbian Full image for download and it will be written to the SD card.  Using "lite" causes the Raspbian lite image to be downloaded.  "normal" is the default.  This selection can be made in the config files, however the command line option will override the config file.
+
+`./rpido.sh -h testsrvr`
+
+Using the -h parameter will take the value "testsrvr" and place it in /etc/hostname effectively renaming your Raspberry PI to 'testsrvr' when looking for it on your network.  The "normal" image will be used and it will be written to the SD card.
 
 `./rpido.sh -i -h rpi3test -c 1 -s`
