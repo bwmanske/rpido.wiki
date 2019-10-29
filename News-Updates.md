@@ -6,6 +6,10 @@ I also added code to create a wifi config file, set the country code, keyboard. 
 
 The VNC server RealVNC isn't working yet. I set up the files but they were reinitialized on the first run. I have confirmed that it will work. I'm looking into other ways of making it work.
 
+## Oct 29 2019
+
+A lot of effort has gone into updating the wiki for this project.  I will continue to work on it. Please check it out.
+
 ## Sept 13 2019
 
 Removed the -k option to keep the file system mounted.  Same for the option to specify a command to run on the command line.  For this type of stuff use the -s option to open a shell as root in the root folder.  This will allow you to execute the commands you would have put on the command line.  The shell will stay open until you type exit.
