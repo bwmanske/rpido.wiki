@@ -1,3 +1,7 @@
+## Oct 29 2019
+
+A lot of effort has gone into updating the wiki for this project.  I will continue to work on it. Please check it out.
+
 ## Oct 27 2019
 
 Added the ability to add users.  Users can be created with passwords and sudo privileges. Look in the example config for more.
@@ -5,10 +9,6 @@ Added the ability to add users.  Users can be created with passwords and sudo pr
 I also added code to create a wifi config file, set the country code, keyboard. The code for this is very simple now but I don't really know what is required for other locals. I welcome any and all suggestions.
 
 The VNC server RealVNC isn't working yet. I set up the files but they were reinitialized on the first run. I have confirmed that it will work. I'm looking into other ways of making it work.
-
-## Oct 29 2019
-
-A lot of effort has gone into updating the wiki for this project.  I will continue to work on it. Please check it out.
 
 ## Sept 13 2019
 
