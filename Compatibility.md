@@ -2,13 +2,45 @@
 
 I need your feedback to confirm compatibility.
 
-### OS
+### Host Operating System
 
-Debian 10 VM
+<table>
+  <tr>
+    <td>Operating System</td>
+    <td>Notes:</td>
+  </tr>
+  <tr>
+    <td>Debian 10 VM</td>
+    <td>Some possible curl issues</td>
+  </tr>
+</table>
 
 ### Raspberry Pi
 
-3B
+<table>
+  <tr>
+    <td>Raspberry Pi HW</td>
+    <td>Notes:</td>
+  </tr>
+  <tr>
+    <td>3B</td>
+    <td>No Issues</td>
+  </tr>
+  <tr>
+    <td>4B</td>
+    <td>No Issues</td>
+  </tr>
+</table>
 
-4B
+### Image Versions
 
+<table>
+  <tr>
+    <td>Image Version</td>
+    <td>Notes:</td>
+  </tr>
+  <tr>
+    <td>Nothing Yet</td>
+    <td>No Issues</td>
+  </tr>
+</table>
