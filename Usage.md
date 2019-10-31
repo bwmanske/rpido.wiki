@@ -57,7 +57,7 @@
 
 `./rpido.sh`
 
-Running the script with no parameters will check for the "normal" (not "full" and not "lite") and download it if necessary and write it to an SD card.
+Running the script with no parameters will check for the "normal" (not "full" and not "lite") and download it if necessary and write it to an SD card. Downloads are placed into the `rpido/DIST` directory, so if the latest zip file already exists in that directory the download will be skipped.
 
 `./rpido.sh -u full`
 
@@ -65,6 +65,14 @@ Using the -u parameter allows the selection of the 3 image sizes.  Here "full" m
 
 `./rpido.sh -h testsrvr`
 
-Using the -h parameter will take the value "testsrvr" and place it in /etc/hostname effectively renaming your Raspberry PI to 'testsrvr' when looking for it on your network.  The "normal" image will be used and it will be written to the SD card.
+Using the -h parameter will take the value "testsrvr" and place it in `/etc/hostname` effectively renaming your Raspberry PI to "testsrvr" when looking for it on your network.  The "normal" image will be used and it will be written to the SD card.
+
+`./rpido.sh -i`
+
+Using -i parameter will download the latest "normal" image if necessary.  It will be written to an image file by the same name in the `rpido` directory.
+
+`./rpido.sh -i -c 1`
+
+In this case, the normal image file operations are written. If the `rpido/config1` doesn't exist or the `rpido-config1.sh` file doesn't exist then the directory will be created and a sample config file properly named and made executable. If 
 
 `./rpido.sh -i -h rpi3test -c 1 -s`
