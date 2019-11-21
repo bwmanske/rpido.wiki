@@ -4,7 +4,7 @@
   <tr>
     <td>-c</td>
     <td>#</td>
-    <td>config # 1..9-Use the files in the rpido/config# directory.<br>config # 0-show descriptions from config files that exist.<br>- If the config does not exist - a template will be created and the script will exit.</td>
+    <td>config # 1..9-Use the files in the rpido/config# directory.<br>config # 0-show descriptions from config files that exist.<br>- If the config does not exist - an example script will be created.</td>
   </tr>
   <tr>
     <td>-w</td>
