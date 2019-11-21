@@ -19,7 +19,7 @@
   <tr>
     <td>-f</td>
     <td>name</td>
-    <td>Search for the file 'name' in the DISTROS sub-directory.<br>- skip the online check for the latest files.</td>
+    <td>Search for the file 'name' in the DISTROS sub-directory.<br>- Skip the online check for the latest files.</td>
   </tr>
   <tr>
     <td>-h</td>
