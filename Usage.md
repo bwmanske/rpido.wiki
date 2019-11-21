@@ -44,7 +44,7 @@
   <tr>
     <td>-v</td>
     <td></td>
-    <td>verbose mode - shell debug mode - maximum console output.</td>
+    <td>verbose mode - shell debug mode with maximum console output.</td>
   </tr>
   <tr>
     <td>-q</td>
